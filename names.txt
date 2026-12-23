@@ -1,6 +1,7 @@
 Teja
 Prathan
 Triveni
+<<<<<<< HEAD
 N Eswara Reddy
 Prasanna
 Tharuna
